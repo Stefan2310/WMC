@@ -1,0 +1,14 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f7f5f0; color: #1b1a17; line-height: 1.5; }
+h1, main > h2 { margin: 1.5rem 2rem; }
+/* Beispiel 3b: Bei Platzmangel umbrechen */
+.reisen { display: flex; flex-wrap: wrap; gap: 1rem; padding: 0 2rem; }
+.reise { flex: 1 1 12rem; min-width: 0; display: flex; flex-direction: column; background: white; padding: 1rem; border: 1px solid #ddd; border-radius: 8px; }
+.reise img { width: 100%; display: block; aspect-ratio: 16 / 9; object-fit: cover; }
+.reise h2 { margin: 0.6rem 0 0; }
+.reise p { margin: 0; }
+/* Beispiel 3c: Preis und Button rechts */
+.ticket { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; padding: 0.75rem 1rem; margin: 0 2rem 2rem; background: white; border-bottom: 1px solid #ddd; }
+.ticket .preis { margin-left: auto; }
+.buchen { background: #7a3fb5; color: white; padding: 0.4rem 0.8rem; border-radius: 6px; text-decoration: none; }
+@media (max-width: 460px) { .reisen { padding: 0 1rem; } .ticket { margin: 0 1rem 2rem; } .reise { flex-basis: 100%; } h1, main > h2 { margin-left: 1rem; } }
